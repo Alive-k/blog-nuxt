@@ -1,0 +1,36 @@
+{
+  "name": "nuxt-app",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "nuxt dev --dotenv .env.development --exec",
+    "test": "nuxt dev --dotenv .env.test --exec",
+    "pro": "nuxt dev --dotenv .env.production --exec",
+    "build": "nuxt build --dotenv .env.development --exec",
+    "build:test": "nuxt build --dotenv .env.test --exec",
+    "build:pro": "nuxt build --dotenv .env.production --exec",
+    "generate": "nuxt generate",
+    "preview": "nuxt preview",
+    "postinstall": "nuxt prepare"
+  },
+  "dependencies": {
+    "@css-render/vue3-ssr": "^0.15.14",
+    "@vueuse/core": "^10.9.0",
+    "@vueuse/nuxt": "^10.9.0",
+    "graceful-fs": "^4.2.11",
+    "nuxt": "^3.11.2",
+    "nuxtjs-naive-ui": "^1.0.2",
+    "vue": "^3.4.27",
+    "vue-router": "^4.4.0"
+  },
+  "devDependencies": {
+    "@ampproject/toolbox-optimizer": "^2.9.0",
+    "@vicons/fluent": "^0.12.0",
+    "@vicons/ionicons5": "^0.12.0",
+    "naive-ui": "^2.38.2",
+    "prettier": "^3.2.5",
+    "sass": "^1.77.2",
+    "unplugin-auto-import": "^0.17.6",
+    "unplugin-vue-components": "^0.27.0"
+  }
+}

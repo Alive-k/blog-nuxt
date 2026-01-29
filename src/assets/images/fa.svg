@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="_图层_2" data-name="图层 2" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 60.1 60.1">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: #000;
+      }
+
+      .cls-1, .cls-2 {
+        stroke-width: 0px;
+      }
+
+      .cls-2 {
+        fill: none;
+      }
+    </style>
+  </defs>
+  <g id="_隔离模式" data-name="隔离模式">
+    <path class="cls-1" d="M36.65,23.75h-3.3c-.6,0-1.1.5-1.1,1.1v3.8h4.4l-.6,4.2h-3.8v7.7h-4.8v-7.7h-4v-4.2h3.9l.1-4v-.7c0-2.4,1.9-4.4,4.3-4.4h4.9v4.2Z"/>
+    <rect class="cls-2" width="60.1" height="60.1"/>
+  </g>
+</svg>
